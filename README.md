@@ -58,6 +58,6 @@ cat ngrep.ts | ngrep "con.*err.*\ {2}.*directory"
 ![img3](./picture/ngrep-regex.gif)
 
 ## License
-[MIT](./LICENSE)
+[MITNC-1.0](./LICENSE)
 
 

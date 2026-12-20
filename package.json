@@ -8,7 +8,7 @@
 	"start": "npm run compile && node ./ngrep.js"
   },
   "author": "mobbing",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "@types/node": "^12.12.16",
     "tsc": "^1.20150623.0",
